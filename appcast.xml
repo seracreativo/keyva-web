@@ -3,6 +3,17 @@
     <channel>
         <title>Keyva</title>
         <item>
+            <title>1.0.13</title>
+            <pubDate>Tue, 08 Dec 2026 23:00:34 +0100</pubDate>
+            <sparkle:version>46</sparkle:version>
+            <sparkle:shortVersionString>1.0.13</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.1</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/seracreativo/keyva-web/releases/download/downloads/Keyva-1.0.13.dmg" length="14540527" type="application/octet-stream" sparkle:edSignature="PpzoPMbESvXPM4QVdhWqbCjS5W1ELweQnTvD1WeJuGMbeU35PaFGuAi0/MVik8MpIz+cCqu1Nd+eSjPbAsquCg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/seracreativo/keyva-web/releases/download/downloads/Keyva46-45.delta" sparkle:deltaFrom="45" length="7156622" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="tGBLe8HltO88LXQ/yQUturrZa24E3bLAjGLNAGz++6165X1TWnwwIEunkSzI9uPGykP2Ew3aTiQbT7sMPcJVBg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.12</title>
             <pubDate>Sun, 06 Sep 2026 19:37:42 +0200</pubDate>
             <sparkle:version>45</sparkle:version>
