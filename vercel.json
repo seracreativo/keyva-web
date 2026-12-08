@@ -3,7 +3,7 @@
   "redirects": [
     {
       "source": "/download",
-      "destination": "https://github.com/seracreativo/keyva-web/releases/download/downloads/Keyva-1.0.12.dmg",
+      "destination": "https://github.com/seracreativo/keyva-web/releases/download/downloads/Keyva-1.0.13.dmg",
       "permanent": false
     }
   ],
